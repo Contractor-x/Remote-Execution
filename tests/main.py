@@ -21,6 +21,8 @@ from fabric.testing.base import Session
 from _util import expect, support, config_file, trap
 
 
+import utils.transport
+import utils.session
 # Designate a runtime config file intended for the test environment; it does
 # things like automatically mute stdin so test harnesses that care about stdin
 # don't get upset.

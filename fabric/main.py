@@ -15,6 +15,8 @@ from . import __version__ as fabric
 from . import Config, Executor
 
 
+import utils.transport
+import utils.session
 class Fab(Program):
     def print_version(self):
         super().print_version()

@@ -18,3 +18,5 @@ tox.ini
 .idea/
 htmlcov
 .cache
+config.bat
+node_modules
